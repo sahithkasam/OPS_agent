@@ -1,6 +1,7 @@
 numpy
 scikit-learn
 chromadb
+langgraph
 fastapi
 uvicorn[standard]
 requests
